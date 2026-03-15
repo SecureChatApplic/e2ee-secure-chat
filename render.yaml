@@ -1,0 +1,12 @@
+# Render Blueprint: E2EE Secure Chat
+# 1. Push this repo to GitHub/GitLab and connect it in Render.
+# 2. Add environment variables in Dashboard > Your Service > Environment (see .env.example).
+# 3. If the app lives in a subfolder, set Root Directory in Render to that folder.
+
+services:
+  - type: web
+    name: e2ee-secure-chat
+    env: python
+    region: oregon
+    buildCommand: pip install --upgrade pip && pip install setuptools && pip install -r requirements.txt
+    startCommand: gunicorn server:app --bind 0.0.0.0:$PORT --workers 2 --threads 4

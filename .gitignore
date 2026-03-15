@@ -1,0 +1,19 @@
+# Env and local DB (do not commit; set env in Render Dashboard)
+.env
+local.db
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
